@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Custom styles for uniqueness */
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .login-form {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        .login-form:hover {
+            transform: scale(1.02);
+        }
+        input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container flex items-center justify-center min-h-screen">
+        <div class="login-form p-8 w-full max-w-md">
+            <div class="text-center mb-6">
+               
+                 <img src="https://media.licdn.com/dms/image/v2/D4D0BAQG4feTbXpaq0w/company-logo_200_200/company-logo_200_200/0/1697346843915?e=2147483647&v=beta&t=6eCzOllCngKpFwferIneF9s0Ec-RyhmmPEG-MGs9Df4"  width="300" height="200">
+              
+              
+                <h1 class="text-2xl font-bold text-gray-800 mt-2">APEC LOGIN</h1>
+                <p class="text-gray-600"></p>
+            </div>
+            <form id="loginForm">
+                <div class="mb-4">
+                    <label for="username" class="block text-gray-700 text-sm font-bold mb-2">Username</label>
+                    <input type="text" id="username" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Enter your username" required>
+                </div>
+                <div class="mb-6">
+                    <label for="password" class="block text-gray-700 text-sm font-bold mb-2">Password</label>
+                    <input type="password" id="password" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Enter your password" required>
+                </div>
+                <div class="flex items-center justify-between">
+                  <centre>
+                  <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded focus:outline-none focus:shadow-outline transition duration-300">
+                        LOGIN
+                    </button>
+                    </centre> 
+                </div>
+            </form>
+            <p class="text-center text-gray-500 text-sm mt-4">
+                Forgot your password? <a href="#" class="text-blue-600 hover:text-blue-800">Reset here</a>
+            </p>
+        </div>
+    </div>
+
+     <script>
+    document.getElementById('loginForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value.trim();
+
+      if (!username || !password) {
+        alert('Please fill in both fields.');
+        return;
+      }
+
+      alert('Login successful!');
+      window.location.href = 'https://www.google.com';
+    });
+  </script>
+</body>
+</html>
+</content>
+</create_file>
